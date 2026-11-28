@@ -7,10 +7,10 @@ I design, implement, maintain and troubleshoot infrastructure, with a focus on r
 ## Core technical expertise
 
 - **Linux:** system administration, troubleshooting and performance optimization
-- **Virtualization:** KVM and VMware
+- **Virtualization:** KVM, VMware ESXi and vCenter, HA, DRS, vMotion, vSS/vDS and lifecycle upgrades
 - **Networking:** Cisco, MikroTik, VLANs, LACP, Nexus vPC, OSPF and BGP exposure
 - **Web and media infrastructure:** NGINX, reverse proxies, load balancing, RTMP/HLS, VOD and distributed CDN caching
-- **Storage and operations:** NFS, infrastructure availability and production incident troubleshooting
+- **Storage and operations:** NFS, iSCSI, Synology, Veeam VM backup and restore, infrastructure availability and production incident troubleshooting
 - **Observability:** Graylog usage reporting, Zabbix monitoring and Telegram notifications
 - **VoIP:** FreePBX
 
@@ -19,6 +19,7 @@ I design, implement, maintain and troubleshoot infrastructure, with a focus on r
 | Project | Scope |
 | --- | --- |
 | [Multi-Site Live Streaming & VOD Delivery Infrastructure](https://github.com/minnthuwinn/multi-site-video-streaming-infrastructure) | Anonymized production architecture case study covering NGINX, CDN caching, network redundancy, storage, monitoring and usage analytics |
+| [Enterprise VMware Virtualization & Data Center Infrastructure](https://github.com/minnthuwinn/enterprise-vmware-datacenter-infrastructure) | End-to-end vSphere deployment, redundant networking, shared storage, commissioning tests and successive major-version upgrades without observed VM workload downtime |
 
 **[Explore my infrastructure engineering portfolio](https://github.com/minnthuwinn/infrastructure-portfolio)**
 
