@@ -20,6 +20,7 @@ I design, implement, maintain and troubleshoot infrastructure, with a focus on r
 | --- | --- |
 | [Multi-Site Live Streaming & VOD Delivery Infrastructure](https://github.com/minnthuwinn/multi-site-video-streaming-infrastructure) | Anonymized production architecture case study covering NGINX, CDN caching, network redundancy, storage, monitoring and usage analytics |
 | [Enterprise VMware Virtualization & Data Center Infrastructure](https://github.com/minnthuwinn/enterprise-vmware-datacenter-infrastructure) | End-to-end vSphere deployment, redundant networking, shared storage, commissioning tests and successive major-version upgrades without observed VM workload downtime |
+| [NGINX Origin Isolation After NFS Storage Failure](https://github.com/minnthuwinn/nginx-nfs-failure-isolation-case-study) | Production incident analysis, NFS/RPC troubleshooting, independent NGINX services and author-confirmed storage failure isolation |
 
 **[Explore my infrastructure engineering portfolio](https://github.com/minnthuwinn/infrastructure-portfolio)**
 
